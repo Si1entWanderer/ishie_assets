@@ -1,0 +1,10 @@
+@font-face {
+  font-family: "Loreley Antiquar";
+  src:
+    url("https://cdn.jsdelivr.net/gh/Si1entWanderer/ishie_assets@1.1/fonts/LoreleyAntiqua/LoreleyAntiqua.woff2")
+      format("woff2"),
+    url("https://cdn.jsdelivr.net/gh/Si1entWanderer/ishie_assets@1.1/fonts/LoreleyAntiqua/LoreleyAntiquat.woff")
+      format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
